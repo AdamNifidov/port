@@ -1,0 +1,239 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Портфолио — Adam Nifidov™</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin:0; padding:0; }
+
+/* --- плавный скролл --- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #0d0d0d, #1a0a2b);
+    color: #eee;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-family: 'Oswald', sans-serif;
+    font-weight: 700;
+    font-size: 3em;
+    color: #e0aaff;
+    text-shadow: 0 0 20px rgba(224,170,255,0.5);
+    display: inline-block;
+}
+
+header h1 sup {
+    font-size: 0.3em;
+    vertical-align: super;
+    margin-left: 2px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #cbb0ff;
+    font-weight: 400;
+    transition: color 0.3s;
+    text-decoration: none;
+}
+
+nav a:hover { color: #fff; }
+
+main {
+    flex: 1;
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+section h2 {
+    font-weight: 500;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: #cbb0ff;
+    text-shadow: 0 0 10px rgba(203,176,255,0.4);
+    font-family: 'Oswald', sans-serif;
+}
+
+/* --- Glassmorphism блок --- */
+.glass-block {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 20px;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 8px 32px rgba(180,127,255,0.4);
+    transition: transform 0.3s, box-shadow 0.3s, background 0.5s;
+    width: 100%;
+    opacity: 0;            
+    transform: translateY(30px); /* для анимации */
+}
+
+/* анимация появления */
+.glass-block.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* список проектов */
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.project-item a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.07);
+    color: #e0c2ff;
+    font-weight: 500;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1em;
+    text-decoration: none;
+    backdrop-filter: blur(10px);
+    transition: background 0.3s, transform 0.3s, box-shadow 0.5s;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.project-item a:hover {
+    background: rgba(255,255,255,0.12);
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(224,170,255,0.5);
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+/* --- эффект тусклости выбранного раздела --- */
+.highlight-dim {
+    animation: dimFlash 1.5s ease;
+}
+
+@keyframes dimFlash {
+    0%   { opacity: 1; transform: scale(1); }
+    20%  { opacity: 0.5; transform: scale(0.98); }
+    50%  { opacity: 0.6; transform: scale(0.99); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Adam Nifidov<sup>™</sup></h1>
+    <nav>
+        <a href="#ggc">GGC</a>
+        <a href="#sgca">SGCA</a>
+        <a href="#sisterhood">Sisterhood</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="ggc">
+    <h2>Gay Guys Community</h2>
+    <div class="glass-block">
+        <div class="project-list">
+            <div class="project-item"><a href="https://t.me/ggc_info_channel" target="_blank">Канал GGC</a></div>
+            <div class="project-item"><a href="https://t.me/+1NoCmcYJgUJkYjU9" target="_blank">Главная беседа GGC</a></div>
+            <div class="project-item"><a href="https://t.me/+TigKrvMh6Q9kNmRi" target="_blank">Беседа для объявлений</a></div>
+            <div class="project-item"><a href="https://t.me/+AUvblh25s9NjYjcy" target="_blank">Беседа для обмена</a></div>
+            <div class="project-item"><a href="https://t.me/GGC_Sapportbot" target="_blank">Бот тех. поддержки</a></div>
+        </div>
+    </div>
+</section>
+
+<section id="sgca">
+    <h2>Safe Gay Community Alliance</h2>
+    <div class="glass-block">
+        <div class="project-list">
+            <div class="project-item"><a href="https://t.me/SGCA_official" target="_blank">Официальный канал SGCA</a></div>
+        </div>
+    </div>
+</section>
+
+<section id="sisterhood">
+    <h2>Sisterhood of Adam</h2>
+    <div class="glass-block">
+        <div class="project-list">
+            <div class="project-item"><a href="https://t.me/SisterhoodOfAdam_Info" target="_blank">Главный канал</a></div>
+            <div class="project-item"><a href="https://t.me/SisterhoodOfAdam_Info/96" target="_blank">Враги и союзники клана</a></div>
+            <div class="project-item"><a href="https://t.me/SisterhoodOfAdam_Info/97" target="_blank">Список вражеских рейдеров</a></div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Контакты</h2>
+    <div class="glass-block">
+        <div class="project-list">
+            <div class="project-item"><a href="https://teletype.in/@adam_nifidov" target="_blank">Teletype: adam_nifidov</a></div>
+            <div class="project-item"><a href="https://t.me/Adam_Adapter" target="_blank">Переходник Telegram: Adam_Adapter</a></div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    &copy; 2026 Adam Nifidov™. Все права защищены.
+</footer>
+
+<script>
+// --- Анимация появления блоков ---
+const blocks = document.querySelectorAll('.glass-block');
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+}, { threshold: 0.2 });
+blocks.forEach(block => observer.observe(block));
+
+// --- Тусклость выбранного раздела при переходе ---
+const navLinks = document.querySelectorAll('nav a');
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        const targetId = link.getAttribute('href').substring(1);
+        const targetSection = document.getElementById(targetId);
+        if (targetSection) {
+            const block = targetSection.querySelector('.glass-block');
+            block.classList.add('highlight-dim');
+            setTimeout(() => block.classList.remove('highlight-dim'), 1500);
+        }
+    });
+});
+</script>
+
+</body>
+</html>
